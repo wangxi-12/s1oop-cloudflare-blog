@@ -6,8 +6,7 @@
   "d1_databases": [
     {
       "binding": "BLOG_DB",
-      "database_name": "s1oop-blog-content",
-      "database_id": "9f4cebc7-ea37-4c15-bdd7-e734cdd39d65"
+      "database_name": "s1oop-blog-content"
     }
   ]
 }
